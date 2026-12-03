@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+# Personal-OS taxonomy and local working files, kept out of the public repository.
+AGENTS.md
+CLAUDE.md
+STATUS.md
+instruction.md
