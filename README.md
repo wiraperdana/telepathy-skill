@@ -24,7 +24,7 @@ For a harness without skills support, tell it once: *"Read `skills/telepathy/SKI
 
 ## Use
 
-Say **"check messages"** to any agent, or *"ask codex to review this with telepathy"*.
+Run **`/telepathy`** in any agent session to check and read unread messages immediately, or say *"/telepathy ask codex to review this"*. In harnesses without slash commands, say **"check messages"**.
 
 ```bash
 skills/telepathy/scripts/telepathy.sh send claude codex review-request "Check branch x" <<'EOF'
